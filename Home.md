@@ -1,4 +1,4 @@
-Dobrodošli na spletni strani foto podjetja!
+**Dobrodošli na spletni strani foto podjetja!**
 
 **KAJ DELA NAŠE FOTO PODJETJE?**
 
